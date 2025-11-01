@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "1038104912587",
+    "project_id": "fluttermytravalytask",
+    "storage_bucket": "fluttermytravalytask.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1038104912587:android:9c1c28777fecbf14a6b14e",
+        "android_client_info": {
+          "package_name": "com.example.flutterscreeningtask"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1038104912587-lpsrvpm1gnoq8bgb0hk0peehgsdm10ek.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.flutterscreeningtask",
+            "certificate_hash": "5873129c3875597603eab65f2906a8c21b888640"
+          }
+        },
+        {
+          "client_id": "1038104912587-j4mkmt1hl3t5fprmrmoaq5kc8586pog3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDk4Qx_R7-8Id9YEc1wwTt5rS5aWl4bU88"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1038104912587-j4mkmt1hl3t5fprmrmoaq5kc8586pog3.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1038104912587-jcdkk6gt9o7hgotau24dh07ue1a4j1hf.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.flutterscreeningtask"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
